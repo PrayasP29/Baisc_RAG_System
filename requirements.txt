@@ -1,0 +1,29 @@
+# LangChain core
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# NVIDIA AI Endpoints
+langchain-nvidia-ai-endpoints
+
+# Vector Database
+chromadb
+
+# Document loaders
+pypdf
+unstructured
+
+# Environment variables
+python-dotenv
+
+# Tokenizer utilities
+tiktoken
+
+# Optional for API serving later
+fastapi
+uvicorn
+
+# Optional useful utilities
+numpy
+pandas
